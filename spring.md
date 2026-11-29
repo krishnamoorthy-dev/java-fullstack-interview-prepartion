@@ -1,22 +1,38 @@
 # 🌱 Spring & Spring Boot Interview Questions And Answers
 
----
+## 📌 1. Spring Framework Architecture
 
-## 📌 1. Spring Boot Architecture
-Spring Boot architecture includes:
+**1. Core Container**
 
-- **Spring Core** – IoC, DI  
-- **Auto-Configuration** – Configures beans automatically  
-- **Spring Boot Starters** – Predefined dependency bundles  
-- **Embedded Servers** – Tomcat, Jetty, Undertow  
-- **Spring Actuator** – Health checks, metrics  
-- **Logging** – Logback, JUL  
-- **Spring Boot CLI / DevTools** – Faster development workflow  
+**Spring Core**
+Manages Java objects and their dependencies automatically.
+* **IoC (Inversion of Control):** Manages the full lifecycle—creating, configuring, storing, and eventually destroying the objects (beans).
+* **DI (Dependency Injection):** Finds the matching object created by the IoC container and passes it into the constructor (or setter/field) of the class that needs it.
 
-Focus:
-- Convention over configuration  
-- Minimal XML  
-- Production-ready  
+**Spring Bean**
+* The object created and managed by the Spring IoC Container.
+
+**Spring Context**
+The container that manages all Spring Beans and is responsible for creating beans, injecting dependencies, and providing beans whenever required.
+
+> **Note:**
+> * **`BeanFactory`:** The basic IoC container provided by Spring.
+> * **`ApplicationContext`:** A more feature-rich container built on top of `BeanFactory`.
+
+**Spring Expression Language (SpEL)**
+A language used to evaluate expressions inside Spring applications.
+
+**Example:** Load values from properties files using `@Value`:
+```java
+@Value("\${app.name}")
+private String appName;
+```
+
+**2. Data Access / Integration**
+
+**3. Web Layer**
+
+**4. Miscellaneous Modules**
 
 ---
 
