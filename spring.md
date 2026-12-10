@@ -29,10 +29,10 @@ private String appName;
 ```
 
 **2. Data Access / Integration**
+* This layer is used to communicate with the database via JPA, Hibernate, or JDBC.
 
 **3. Web Layer**
-
-**4. Miscellaneous Modules**
+* This layer comprises spring-webmvc (Web-Servlet) modules to route incoming HTTP requests to specific controller classes. 
 
 ---
 
